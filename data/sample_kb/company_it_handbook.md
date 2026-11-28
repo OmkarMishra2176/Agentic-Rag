@@ -1,4 +1,3 @@
-
 # Internal IT Support Handbook
 
 ## VPN Access
@@ -61,3 +60,5 @@ Provide the following information:
 IT will initiate device lock/wipe procedures and coordinate with Security.
 
 **Do not attempt to remotely recover the device yourself.**
+
+

@@ -9,6 +9,7 @@ from langchain_community.document_loaders import (
     CSVLoader,
     JSONLoader
 )
+from langchain_text_splitters import RecursiveCharacterTextSplitter
 from docx import Document as DocxDocument
 
 

@@ -1,1 +1,1 @@
-# Agentic-Rag
+# Enterprise IT Support Agentic RAG Copilot
